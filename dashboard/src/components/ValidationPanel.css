@@ -1,0 +1,89 @@
+.validation-panel .validation-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.validation-panel .validation-section {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: border-color 0.2s;
+}
+
+.validation-panel .validation-section:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.validation-panel .neupert-section {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.06), rgba(59, 130, 246, 0.04));
+  border-color: rgba(16, 185, 129, 0.15);
+}
+
+.validation-panel h4 {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.validation-panel .icon {
+  font-size: 1rem;
+}
+
+.validation-panel .validation-description {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.validation-panel .metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.validation-panel .metric-row:last-child {
+  border-bottom: none;
+}
+
+.validation-panel .metric-label {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.validation-panel .metric-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.validation-panel .metric-value.good {
+  color: #10b981;
+}
+
+.validation-panel .metric-value.warning {
+  color: #f59e0b;
+}
+
+.validation-panel .neupert-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: rgba(16, 185, 129, 0.12);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  margin-left: auto;
+}

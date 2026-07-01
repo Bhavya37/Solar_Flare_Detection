@@ -1,0 +1,16 @@
+/* ===== Dual Light Curve ===== */
+
+.dual-lightcurve {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lightcurve-card {
+  padding: 16px;
+  overflow: hidden;
+}
+
+.lightcurve-card .js-plotly-plot {
+  border-radius: var(--radius-md);
+}

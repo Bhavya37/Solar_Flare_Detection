@@ -1,6 +1,6 @@
 # ☀️ FlareCast — Solar Flare Prediction from Aditya-L1
 
-**PS15: Forecasting & Nowcasting Solar Flares using SoLEXS and HEL1OS Data**
+**PS: Forecasting & Nowcasting Solar Flares using SoLEXS and HEL1OS Data**
 
 A dual-channel X-ray fusion model that predicts solar flare class (B/C/M/X) during the rise phase, before the peak, with uncertainty quantification and physics validation.
 
